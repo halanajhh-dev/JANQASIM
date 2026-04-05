@@ -1,0 +1,310 @@
+body{
+font-family: Arial;
+margin:0;
+background:#FFDAB3;
+color:#574964;
+}
+
+header{
+background:#574964;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#FFDAB3;
+}
+
+.hero{
+background:#C8AAAA;
+padding:70px;
+text-align:center;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:260px;
+margin:15px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.gallery img{
+width:220px;
+margin:10px;
+border-radius:10px;
+}
+
+button{
+background:#9F8383;
+border:none;
+padding:12px 25px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#574964;
+}
+
+footer{
+background:#574964;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+/* Contact Section */
+
+section{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:60px;
+}
+
+form{
+background:white;
+padding:40px;
+width:400px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+section h2{
+text-align:center;
+margin-bottom:20px;
+color:#574964;
+}
+
+section p{
+text-align:center;
+margin-bottom:25px;
+}
+
+label{
+font-weight:bold;
+color:#574964;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #C8AAAA;
+border-radius:6px;
+font-size:14px;
+}
+
+textarea{
+resize:none;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#9F8383;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#574964;
+}
+.hero-image{
+width:100%;
+height:auto;       /* يحافظ على نسبة العرض والارتفاع */
+display:block;
+margin-top:20px;
+border-radius:0;   /* يمكن إزالة الحواف إذا تريد الصورة كاملة */
+}
+.hero-images img{
+width:100%;
+.hero-images img{
+  width:100%;
+  max-width:none;    /* إزالة الحد الأقصى */
+  border-radius:0;   /* بدون حواف إذا تريد */
+  margin-top:20px;
+  display:block;
+}
+border-radius:12px;
+margin-top:20px;
+display:block;
+}
+.hero-images img + img{
+margin-top:40px;  /* المسافة بين كل صورة وأخرى */
+}
+video {
+  margin-top: 50px;
+}
+.gallery-section{
+    text-align: center;
+    padding: 40px;
+}
+
+.gallery-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.gallery-card{
+    background: #e6e6e6;
+    padding: 0px;
+    border-radius: 0px;
+}
+
+.gallery-card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* خلفية الصفحة بيج دافئ */
+body {
+  background-color: #f7e6d7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* تصميم الرأس والقائمة */
+header {
+  background-color: #6b5876;
+  color: white;
+  padding: 20px 30px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* تنسيق القسم الخاص بالنموذج */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+/* تصميم النموذج */
+form {
+  background-color: #fff8f0;
+  padding: 40px 45px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(178, 145, 106, 0.3);
+  width: 380px;
+  max-width: 100%;
+  transition: box-shadow 0.3s ease;
+}
+
+form:hover {
+  box-shadow: 0 12px 40px rgba(178, 145, 106, 0.5);
+}
+
+/* تسميات الحقول */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #a97445;
+  font-size: 14px;
+}
+
+/* حقول الإدخال ومربع النص */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 25px;
+  border: 2px solid #ddcba4;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #7a5e3c;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #faf1e6;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+  border-color: #a97445;
+  box-shadow: 0 0 8px rgba(169, 116, 69, 0.5);
+  outline: none;
+  background-color: #fff8f0;
+}
+
+textarea {
+  resize: vertical;
+  height: 110px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* زر الإرسال */
+button {
+  width: 100%;
+  background: linear-gradient(45deg, #a97445, #d1b280);
+  border: none;
+  padding: 15px 0;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(169, 116, 69, 0.6);
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #d1b280, #a97445);
+  box-shadow: 0 8px 25px rgba(209, 178, 128, 0.8);
+}
